@@ -31,7 +31,7 @@ Below is a list of the operation types, and their binary representations.
 `x` denotes variable bits depending which read/write modes are combined into 1 final instruction  
 `+` denotes variable bits that specify the instruction sub-type being described in the current paragraph  
 ```
-000000--------- = Hault (stop system clock until user resumes, or resets)
+000000--------- = halt (stop system clock until user resumes, or resets)
 
 111111--------- = Reset (all counters, registers, memory, will be reset to 0, and computer will continue processing)
 

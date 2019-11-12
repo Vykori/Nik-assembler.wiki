@@ -1,6 +1,6 @@
 N.I.K. Computer = Nik's Instructable Kilobyte Computer
 
-NIKP's list of components:
+N.I.K.'s list of components:
 * 128 16-bit words of Random Access Memory ("RAM")
 * 384 words of ROM, totaling exactly 8196 bits (a "kilobyte") of memory
 * 16 input levers ("input")
